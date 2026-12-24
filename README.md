@@ -29,7 +29,13 @@ python3 deid_mini.py contract.txt -o contract_cleaned.txt --map secret_map.json
 - **Подготовка базы знаний для чат-бота с проверкой** (отсев дублей, реестр споров цифр между прайсами и регламентами + `10` контрольных вопросов с дословными цитатами для приёмки бота) — от `7 000 ₽` до 100 страниц.
 - **Структурированная расшифровка интервью и записей** (оглавление, темы, дословные цитаты с точной минутой).
 
-👉 **Бесплатная проба на 3–5 ваших страницах до оплаты и онлайн-проверка в браузере:** [Посадочная мастерской «Чистый текст»](https://antigrav3026-cyber.github.io/clean-text/)
+👉 **Бесплатная автопроба до 5 страниц в Telegram (за 5–10 сек, PDF/скан/DOCX/XLSX/TXT):** [@clean_text_intake_bot](https://t.me/clean_text_intake_bot)
+👉 **Онлайн-проверка в браузере (0 байт в сеть) и стенд «Было → Стало»:** [Посадочная мастерской «Чистый текст»](https://antigrav3026-cyber.github.io/clean-text/) · [Полный перечень 24 классов очистки](https://antigrav3026-cyber.github.io/clean-text/obezlichivanie-dokumentov.html#full-list)
+
+---
+
+### Ключевые запросы / Search Keywords (RU / EN)
+Обезличивание документов перед ChatGPT и Claude · Анонимизация договоров и выгрузок 152-ФЗ · Удаление персональных данных из текста Python · Подготовка базы знаний для чат-бота с проверкой противоречий · Russian PII redaction & document de-identification before LLM (MIT, zero dependencies).
 
 ## Лицензия
 MIT
