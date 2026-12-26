@@ -29,7 +29,7 @@ python3 deid_mini.py contract.txt -o contract_cleaned.txt --map secret_map.json
 - **Подготовка базы знаний для чат-бота с проверкой** (отсев дублей, реестр споров цифр между прайсами и регламентами + `10` контрольных вопросов с дословными цитатами для приёмки бота) — от `7 000 ₽` до 100 страниц.
 - **Структурированная расшифровка интервью и записей** (оглавление, темы, дословные цитаты с точной минутой).
 
-👉 **Бесплатная автопроба до 5 страниц в Telegram (за 5–10 сек, PDF/скан/DOCX/XLSX/TXT):** [@clean_text_3026_bot](https://t.me/clean_text_3026_bot)
+👉 **Бесплатная автопроба до 5 страниц в Telegram (за 5–10 сек, PDF/скан/DOCX/XLSX/TXT):** [@clean_text_intake_bot](https://t.me/clean_text_intake_bot)
 👉 **Онлайн-проверка в браузере (0 байт в сеть) и стенд «Было → Стало»:** [Посадочная мастерской «Чистый текст»](https://antigrav3026-cyber.github.io/clean-text/) · [Полный перечень 24 классов очистки](https://antigrav3026-cyber.github.io/clean-text/obezlichivanie-dokumentov.html#full-list)
 
 ---
